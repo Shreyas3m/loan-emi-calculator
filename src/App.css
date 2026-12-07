@@ -1,0 +1,121 @@
+/* Loan EMI Calculator - Component Styles */
+
+/* Calculator container */
+.calculator-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+/* Main heading */
+.calculator-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 32px;
+  color: #1e293b;
+}
+
+/* Description */
+.calculator-description {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+  font-size: 16px;
+}
+
+/* Calculator card */
+.calculator-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Input group */
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #2563eb;
+}
+
+/* Calculate button */
+.calculate-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.calculate-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Results section */
+.result-section {
+  margin-top: 30px;
+  padding: 22px;
+  background-color: #eff6ff;
+  border-radius: 8px;
+}
+
+.result-section h2 {
+  margin-bottom: 18px;
+  color: #1e40af;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+/* Error message */
+.error-message {
+  color: #dc2626;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .calculator-container {
+    padding: 15px;
+    margin: 20px auto;
+  }
+
+  .calculator-card {
+    padding: 20px;
+  }
+
+  .calculator-title {
+    font-size: 26px;
+  }
+
+  .result-item {
+    font-size: 14px;
+  }
+}
